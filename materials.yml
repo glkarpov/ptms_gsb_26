@@ -63,3 +63,8 @@
   number: "12-13"
   section: Точечные оценки
   lectures: /lectures/lecture_12.pdf
+
+- title: Доверительные интервалы I: интервалы для одного параметра.
+  number: 14
+  section: Доверительные интервалы
+  lectures: /lectures/lecture_14.pdf
