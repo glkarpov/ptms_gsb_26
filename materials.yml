@@ -64,7 +64,12 @@
   section: Точечные оценки
   lectures: /lectures/lecture_12.pdf
 
-- title: Доверительные интервалы I: интервалы для одного параметра.
+- title: "Доверительные интервалы I: интервалы для одного параметра."
   number: 14
   section: Доверительные интервалы
   lectures: /lectures/lecture_14.pdf
+
+- title: "Доверительные интервалы II: интервалы для разности параметров."
+  number: 15
+  section: Доверительные интервалы
+  lectures: /lectures/lecture_15.pdf
