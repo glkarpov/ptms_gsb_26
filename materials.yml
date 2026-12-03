@@ -73,3 +73,8 @@
   number: 15
   section: Доверительные интервалы
   lectures: /lectures/lecture_15.pdf
+  download:
+    - label: "📝 Сборник сценариев"
+      url: https://edu.glebkarpov.com/math_stat_shared/materials/ci_cookbook_2026.pdf
+    - label: "📊 Таблица t-распределения"
+      url: https://edu.glebkarpov.com/math_stat_shared/materials/t-dist-table.pdf
