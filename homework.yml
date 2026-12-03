@@ -41,3 +41,7 @@
 - title: Метод моментов. Метод максимального правдоподобия (MLE).
   number: 11
   problem_sets: /assignments/ha_topic_11.pdf
+
+- title: Доверительные интервалы.
+  number: 12
+  problem_sets: /assignments/ha_topic_12.pdf
