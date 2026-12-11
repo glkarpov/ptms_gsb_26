@@ -78,3 +78,8 @@
       url: https://edu.glebkarpov.com/math_stat_shared/materials/ci_cookbook_2026.pdf
     - label: "📊 Таблица t-распределения"
       url: https://edu.glebkarpov.com/math_stat_shared/materials/t-dist-table.pdf
+
+- title: "Введение в тестирование гипотез. Гипотезы об одном параметре."
+  number: 16
+  section: Проверка статистических гипотез
+  lectures: /lectures/lecture_16.pdf
