@@ -80,6 +80,9 @@
       url: https://edu.glebkarpov.com/math_stat_shared/materials/t-dist-table.pdf
 
 - title: "Введение в тестирование гипотез. Гипотезы об одном параметре."
-  number: 16
+  number: "16-17"
   section: Проверка статистических гипотез
   lectures: /lectures/lecture_16.pdf
+  download:
+    - label: "📝 Сборник сценариев"
+      url: https://edu.glebkarpov.com/math_stat_shared/materials/ht_cookbook_2026.pdf
